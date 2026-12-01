@@ -1,0 +1,8 @@
+{
+  "name": "mev-antigravity",
+  "version": "0.1.0",
+  "description": "Antigravity micro-eviction cadence and 75k seat-state bridge adapter. Runs the frozen mev-cadence program over Antigravity transcripts via a Stop lifecycle hook — bridge, not fork. Disabled by default; enable explicitly after configuring.",
+  "disabled": true,
+  "author": "mev-antigravity maintainers",
+  "license": "MIT"
+}

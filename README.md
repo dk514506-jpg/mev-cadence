@@ -99,6 +99,12 @@ compaction bookkeeping), `reverie` logic, `vmem_lift`.
 - `g6_probe.py` — G6 seeded-constraint probe (probe pattern pre-ratified;
   probe records tagged, retained).
 
+### `mev-antigravity/` — Antigravity bridge plugin (v0.1.0)
+
+Self-contained Antigravity plugin (Stop hook, rolling cadence, 75k
+seat-state mirror, shipped `disabled: true`). See
+[`mev-antigravity/README.md`](mev-antigravity/README.md).
+
 ### `docs/` — design record
 
 `DESIGN-VAULT-ENGRAPHIS-MEMOS-2026-10-28.md` (architecture of record,

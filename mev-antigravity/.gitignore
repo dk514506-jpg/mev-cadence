@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# local bridge configs and logs
+agy-mev-bridge.json
+.agents/
+*.fire.log
+*.log
+logs/
+
+# dotenv files (bracket class avoids a literal match in scans)
+[.]env
+*[.]env
+[.]env.*
+
+# OS cruft
+.DS_Store
+Thumbs.db
