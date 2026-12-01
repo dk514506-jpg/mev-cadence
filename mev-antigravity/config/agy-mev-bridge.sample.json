@@ -1,0 +1,25 @@
+{
+  "seat": "antigravity",
+  "platform": "antigravity",
+  "basis": "inclusive-inputTokens",
+  "ledger_dir": "~/mev-bridge/ledgers",
+  "obsidian_root": "~/mev-bridge/vault",
+  "vault_log": "~/mev-bridge/vault/log.md",
+  "fire_log": "~/mev-bridge/ledgers/plugin-fires.jsonl",
+  "seat_fire_log": "~/mev-bridge/ledgers/seat-fires-antigravity.jsonl",
+  "charge_path": "~/mev-bridge/charge.md",
+  "campaign_root": "/path/to/micro-eviction",
+  "micro_eviction_root": "/path/to/micro-eviction",
+  "tools_root": "/path/to/tools",
+  "brain_roots": [
+    "~/.gemini/antigravity-cli/brain",
+    "~/.gemini/antigravity/brain",
+    "~/.gemini/antigravity-ide/brain"
+  ],
+  "engraphis_db": "~/.engraphis/memory.db",
+  "seat_state_staging_workspace": "seat-state-staging",
+  "poll_interval_s": 60,
+  "service_factory": null,
+  "mev_vault_hook_off": false,
+  "agy_seat75k_off": false
+}

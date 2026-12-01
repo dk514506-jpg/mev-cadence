@@ -1,0 +1,11 @@
+{
+  "mev-antigravity": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/agy-mev-stop.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
